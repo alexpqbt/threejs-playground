@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  background: #FF8FB7;
+  background: radial-gradient(circle, rgba(255, 143, 183, 1) 0%, rgba(232, 60, 145, 1) 100%);
+}
+
+@keyframes manicZoom {
+  from {font-size: 3em;}
+  to {font-size: 4em;}
+}
+
+#headline {
+  font-family: cursive;
+  text-transform: uppercase;
+  font-size: 4em;
+  font-weight: bold;
+  color: white;
+  position: absolute;
+  bottom: 250px;
+  width: 100%;
+  text-align: center;
+  z-index: 100;
+  display:block;
+  animation-name: manicZoom;
+  animation-duration: 0.3s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-timing-function: ease-in-out;
+}
